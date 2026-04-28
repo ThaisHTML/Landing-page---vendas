@@ -1,0 +1,74 @@
+/* Configuração geral: tira as margens chatas que vêm no navegador */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* O fundo do site com aquele efeito degradê (do vermelho escuro para o preto) */
+body {
+    background: radial-gradient(circle, #800000, #000000);
+    color: white; /* Cor da letra */
+    height: 100vh; /* Ocupa a altura toda da tela */
+}
+
+/* Estilo do Menu */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+.links span {
+    margin-left: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Organiza o conteúdo em duas colunas (Texto na esquerda, Fone na direita) */
+.principal {
+    display: flex; 
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+/* Tamanho do título principal */
+h1 {
+    font-size: 50px;
+}
+
+/* Estilo das caixinhas brancas arredondadas */
+.caixa {
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Estilo do Botão */
+#botaoComprar {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+/* Efeito de quando passa o mouse no botão */
+#botaoComprar:hover {
+    background-color: #b30000;
+}
+
+/* Estilo da Imagem do fone */
+.imagem img {
+    width: 400px;
+    /* Faz a imagem ficar levemente "torta" para dar estilo */
+    transform: rotate(-15deg);
+}
