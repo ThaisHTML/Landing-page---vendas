@@ -1,4 +1,3 @@
-/* Configuração geral: tira as margens chatas que vêm no navegador */
 * {
     margin: 0;
     padding: 0;
@@ -68,7 +67,7 @@ h1 {
 
 /* Estilo da Imagem do fone */
 .imagem img {
-    width: 400px;
+    width: 500px;
     /* Faz a imagem ficar levemente "torta" para dar estilo */
     transform: rotate(-15deg);
 }
